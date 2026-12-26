@@ -1,7 +1,7 @@
 // Draws assets/stats-dark.svg and assets/stats-light.svg from the GitHub API. No packages needed.
 import { readFile, writeFile } from 'node:fs/promises';
 
-const LOGIN = 'KevinSiddhpura';
+const LOGIN = 'siddhpurakevin';
 const glyphs = JSON.parse(await readFile(new URL('./glyphs.json', import.meta.url)));
 
 async function query(text) {
